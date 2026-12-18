@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatEmptyPlaceholder.tsx in components/ChatEmptyPlaceholder.
+ */
 import React, {useContext} from 'react';
 import {Image, View} from 'react-native';
 import {Button, Text} from 'react-native-paper';
