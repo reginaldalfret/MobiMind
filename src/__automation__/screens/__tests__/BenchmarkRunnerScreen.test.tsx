@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for BenchmarkRunnerScreen.test.tsx in __automation__/screens/__tests__.
+ */
 import React from 'react';
 import {act} from 'react-test-renderer';
 
