@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Bubble.tsx in components/Bubble.
+ */
 import type {ReactNode} from 'react';
 import React, {useContext} from 'react';
 import {Animated} from 'react-native';
