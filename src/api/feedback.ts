@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for feedback.ts in api.
+ */
 import {Platform} from 'react-native';
 
 import axios from 'axios';
