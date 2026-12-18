@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatGenerationSettingsSheet.tsx in components/ChatGenerationSettingsSheet.
+ */
 import React, {useContext, useEffect, useState} from 'react';
 import {Sheet} from '../Sheet/Sheet';
 import {CompletionSettings} from '..';
