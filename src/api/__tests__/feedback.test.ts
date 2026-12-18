@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for feedback.test.ts in api/__tests__.
+ */
 import axios from 'axios';
 import {Platform} from 'react-native';
 import DeviceInfo from 'react-native-device-info';
