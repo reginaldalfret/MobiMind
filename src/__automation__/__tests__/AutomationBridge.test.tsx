@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AutomationBridge.test.tsx in __automation__/__tests__.
+ */
 import React from 'react';
 import {render} from '@testing-library/react-native';
 
