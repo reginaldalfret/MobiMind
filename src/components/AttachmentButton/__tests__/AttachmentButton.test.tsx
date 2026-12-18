@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AttachmentButton.test.tsx in components/AttachmentButton/__tests__.
+ */
 import React from 'react';
 import {fireEvent} from '@testing-library/react-native';
 import {render} from '../../../../jest/test-utils';
