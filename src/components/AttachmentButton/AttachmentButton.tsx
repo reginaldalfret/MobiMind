@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AttachmentButton.tsx in components/AttachmentButton.
+ */
 import * as React from 'react';
 import {
   GestureResponderEvent,
