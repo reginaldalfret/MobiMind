@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for hf.test.ts in api/__tests__.
+ */
 import axios from 'axios';
 import {fetchGGUFSpecs, fetchModelFilesDetails, fetchModels} from '../hf';
 
