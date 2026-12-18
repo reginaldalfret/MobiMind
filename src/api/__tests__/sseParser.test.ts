@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for sseParser.test.ts in api/__tests__.
+ */
 import {parseSSELine, SSEParser} from '../sseParser';
 
 describe('parseSSELine', () => {
