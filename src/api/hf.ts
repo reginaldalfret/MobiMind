@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for hf.ts in api.
+ */
 import axios from 'axios';
 
 import {urls} from '../config';
