@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ttsAutomation.ts in __automation__.
+ */
 import {Platform} from 'react-native';
 
 import {getEngine, ttsRuntime} from '../services/tts';
