@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AssistantTurnFooter.tsx in components/AssistantTurnFooter.
+ */
 import React, {useContext} from 'react';
 import {TouchableOpacity, View} from 'react-native';
 
