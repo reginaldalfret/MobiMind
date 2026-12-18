@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AutomationBridge.tsx in __automation__.
+ */
 import React from 'react';
 
 import {MemoryAdapter} from './adapters/MemoryAdapter';
