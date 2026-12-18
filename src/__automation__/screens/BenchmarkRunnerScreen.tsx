@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for BenchmarkRunnerScreen.tsx in __automation__/screens.
+ */
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {Button, ScrollView, StyleSheet, Text, View} from 'react-native';
 import {useRoute} from '@react-navigation/native';
