@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatHeader.tsx in components/ChatHeader.
+ */
 import React from 'react';
 import {Platform, View} from 'react-native';
 import {observer} from 'mobx-react';
