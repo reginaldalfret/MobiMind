@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatGenerationSettingsSheet.test.tsx in components/ChatGenerationSettingsSheet/__tests__.
+ */
 import React from 'react';
 import {fireEvent, render, act} from '../../../../jest/test-utils';
 import {Alert} from 'react-native';
