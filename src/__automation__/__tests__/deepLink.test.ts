@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for deepLink.test.ts in __automation__/__tests__.
+ */
 import {dispatchAutomationDeepLink} from '../deepLink';
 
 import type {DeepLinkParams} from '../../services/DeepLinkService';
