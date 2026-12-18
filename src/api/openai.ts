@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for openai.ts in api.
+ */
 import * as RNFS from '@dr.pogodin/react-native-fs';
 
 import {SSEParser} from './sseParser';
