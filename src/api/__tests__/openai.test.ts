@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for openai.test.ts in api/__tests__.
+ */
 import {
   fetchModels,
   fetchModelsWithHeaders,
