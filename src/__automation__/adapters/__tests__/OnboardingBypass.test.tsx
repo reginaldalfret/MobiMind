@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for OnboardingBypass.test.tsx in __automation__/adapters/__tests__.
+ */
 import React from 'react';
 
 import {render} from '../../../../jest/test-utils';
