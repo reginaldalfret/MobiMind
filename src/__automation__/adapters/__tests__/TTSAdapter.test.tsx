@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for TTSAdapter.test.tsx in __automation__/adapters/__tests__.
+ */
 import React from 'react';
 
 import {render, fireEvent, waitFor} from '../../../../jest/test-utils';
