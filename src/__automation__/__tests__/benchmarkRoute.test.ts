@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for benchmarkRoute.test.ts in __automation__/__tests__.
+ */
 import {isBenchmarkRunnerUrl, parseBenchmarkAutostart} from '../benchmarkRoute';
 
 describe('benchmarkRoute', () => {
