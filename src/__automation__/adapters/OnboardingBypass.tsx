@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for OnboardingBypass.tsx in __automation__/adapters.
+ */
 import React from 'react';
 
 import {uiStore} from '../../store';
