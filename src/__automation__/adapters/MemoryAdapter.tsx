@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for MemoryAdapter.tsx in __automation__/adapters.
+ */
 import React, {useCallback, useState} from 'react';
 import {View, TextInput, Text, StyleSheet} from 'react-native';
 
