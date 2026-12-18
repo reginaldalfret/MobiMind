@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for completionEngines.ts in api.
+ */
 import {LlamaContext} from 'llama.rn';
 
 import {streamChatCompletion} from './openai';
