@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Avatar.test.tsx in components/Avatar/__tests__.
+ */
 import {render} from '@testing-library/react-native';
 import * as React from 'react';
 
