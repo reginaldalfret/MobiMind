@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Bubble.test.tsx in components/Bubble/__tests__.
+ */
 import React from 'react';
 
 import {Text} from 'react-native-paper';
