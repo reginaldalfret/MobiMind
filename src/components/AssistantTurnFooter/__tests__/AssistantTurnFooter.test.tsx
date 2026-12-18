@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AssistantTurnFooter.test.tsx in components/AssistantTurnFooter/__tests__.
+ */
 import React from 'react';
 import {runInAction} from 'mobx';
 
