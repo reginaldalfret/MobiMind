@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/Bubble.
+ */
 import {StyleSheet} from 'react-native';
 
 import {MessageType, Theme} from '../../utils/types';
