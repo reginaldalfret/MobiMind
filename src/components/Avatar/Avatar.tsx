@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Avatar.tsx in components/Avatar.
+ */
 import * as React from 'react';
 import {Image, StyleSheet, Text, View} from 'react-native';
 
