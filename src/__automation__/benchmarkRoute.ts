@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for benchmarkRoute.ts in __automation__.
+ */
 // Deep-link protocol surface for the E2E benchmark runner. Owns the URL
 // prefix, the prefix matcher, and the autostart query parser — i.e. every
 // shape-bound piece of the `pocketpal://e2e/benchmark[...]` contract.
