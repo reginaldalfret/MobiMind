@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for benchmark.test.ts in api/__tests__.
+ */
 import axios from 'axios';
 import {submitBenchmark} from '../benchmark';
 import * as utils from '../../utils/fb';
