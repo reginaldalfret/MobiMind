@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatInput.tsx in components/ChatInput.
+ */
 import * as React from 'react';
 import {
   TextInput,
