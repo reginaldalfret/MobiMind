@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for BannerRow.tsx in components/ChatView.
+ */
 import React, {useContext} from 'react';
 import {View} from 'react-native';
 
