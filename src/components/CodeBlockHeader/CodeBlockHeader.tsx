@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CodeBlockHeader.tsx in components/CodeBlockHeader.
+ */
 import React from 'react';
 import {View, Text, TouchableOpacity} from 'react-native';
 
