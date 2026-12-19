@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Dialog.test.tsx in components/Dialog/__tests__.
+ */
 import React from 'react';
 import {fireEvent, render} from '../../../../jest/test-utils';
 import {Dialog} from '../Dialog';
