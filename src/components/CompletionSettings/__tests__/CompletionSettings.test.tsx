@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CompletionSettings.test.tsx in components/CompletionSettings/__tests__.
+ */
 import React from 'react';
 import {render, fireEvent} from '@testing-library/react-native';
 import {CompletionSettings} from '../CompletionSettings';
