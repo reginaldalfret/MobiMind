@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatHeaderTitle.tsx in components/ChatHeaderTitle.
+ */
 import React, {useContext} from 'react';
 import {View} from 'react-native';
 import {observer} from 'mobx-react';
