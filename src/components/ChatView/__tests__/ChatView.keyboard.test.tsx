@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatView.keyboard.test.tsx in components/ChatView/__tests__.
+ */
 import * as React from 'react';
 import {Platform} from 'react-native';
 
