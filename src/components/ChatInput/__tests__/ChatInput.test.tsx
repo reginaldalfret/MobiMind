@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatInput.test.tsx in components/ChatInput/__tests__.
+ */
 import {fireEvent, waitFor} from '@testing-library/react-native';
 import * as React from 'react';
 import {ScrollView, Alert} from 'react-native';
