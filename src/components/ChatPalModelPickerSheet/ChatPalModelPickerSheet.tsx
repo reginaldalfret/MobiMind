@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatPalModelPickerSheet.tsx in components/ChatPalModelPickerSheet.
+ */
 import React, {useRef, useContext, useEffect} from 'react';
 import {Alert, Dimensions, View, Pressable, Keyboard} from 'react-native';
 import {observer} from 'mobx-react';
