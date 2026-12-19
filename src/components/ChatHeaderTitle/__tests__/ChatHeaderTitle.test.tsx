@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatHeaderTitle.test.tsx in components/ChatHeaderTitle/__tests__.
+ */
 import React from 'react';
 import {render} from '../../../../jest/test-utils';
 import {ChatHeaderTitle} from '../ChatHeaderTitle';
