@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CompletionSettings.tsx in components/CompletionSettings.
+ */
 import {View} from 'react-native';
 import React from 'react';
 
