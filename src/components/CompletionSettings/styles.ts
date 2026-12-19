@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/CompletionSettings.
+ */
 import {Platform, StyleSheet} from 'react-native';
 
 import {Theme} from '../../utils/types';
