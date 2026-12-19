@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Divider.tsx in components/Divider.
+ */
 import React from 'react';
 
 import {Divider as PaperDivider, DividerProps} from 'react-native-paper';
