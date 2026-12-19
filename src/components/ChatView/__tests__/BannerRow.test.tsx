@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for BannerRow.test.tsx in components/ChatView/__tests__.
+ */
 import React from 'react';
 import {runInAction} from 'mobx';
 
