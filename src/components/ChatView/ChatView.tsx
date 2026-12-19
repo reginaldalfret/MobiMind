@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatView.tsx in components/ChatView.
+ */
 import * as React from 'react';
 import {
   FlatList,
