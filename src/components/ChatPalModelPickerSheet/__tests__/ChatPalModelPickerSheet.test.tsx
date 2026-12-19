@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatPalModelPickerSheet.test.tsx in components/ChatPalModelPickerSheet/__tests__.
+ */
 import React from 'react';
 import {render, fireEvent, waitFor} from '@testing-library/react-native';
 import {Alert, Keyboard} from 'react-native';
