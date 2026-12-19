@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Dialog.tsx in components/Dialog.
+ */
 import React, {ReactNode} from 'react';
 import {
   ViewStyle,
