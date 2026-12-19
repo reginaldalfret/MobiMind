@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/Checkbox.
+ */
 import {StyleSheet} from 'react-native';
 
 import type {Theme} from '../../utils/types';
