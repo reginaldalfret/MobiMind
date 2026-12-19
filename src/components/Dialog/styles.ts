@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/Dialog.
+ */
 import {Dimensions, StyleSheet} from 'react-native';
 
 import {Theme} from '../../utils/types';
