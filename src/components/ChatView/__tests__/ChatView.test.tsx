@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatView.test.tsx in components/ChatView/__tests__.
+ */
 //import {fireEvent, render} from '@testing-library/react-native';
 import * as React from 'react';
 import {runInAction} from 'mobx';
