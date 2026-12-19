@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChatView.assistantTurn.test.tsx in components/ChatView/__tests__.
+ */
 import * as React from 'react';
 import {runInAction} from 'mobx';
 
