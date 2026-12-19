@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CircularActivityIndicator.tsx in components/CircularActivityIndicator.
+ */
 import * as React from 'react';
 import {Animated, ColorValue, Easing, StyleProp, ViewStyle} from 'react-native';
 
