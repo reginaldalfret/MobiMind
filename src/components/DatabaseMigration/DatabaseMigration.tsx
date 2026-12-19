@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for DatabaseMigration.tsx in components/DatabaseMigration.
+ */
 import React from 'react';
 import {View, ActivityIndicator, Text, StyleSheet} from 'react-native';
 import {observer} from 'mobx-react-lite';
