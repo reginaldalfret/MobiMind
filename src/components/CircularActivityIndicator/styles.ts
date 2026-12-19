@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/CircularActivityIndicator.
+ */
 import {ColorValue, StyleSheet} from 'react-native';
 
 const styles = ({color, size}: {color: ColorValue; size: number}) =>
