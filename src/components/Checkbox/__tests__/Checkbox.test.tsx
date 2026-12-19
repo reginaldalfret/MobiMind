@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Checkbox.test.tsx in components/Checkbox/__tests__.
+ */
 import React from 'react';
 import {Checkbox} from '../Checkbox';
 import {fireEvent, render} from '../../../../jest/test-utils';
