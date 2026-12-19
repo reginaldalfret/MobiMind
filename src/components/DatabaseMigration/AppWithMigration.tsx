@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AppWithMigration.tsx in components/DatabaseMigration.
+ */
 import React, {useEffect} from 'react';
 import {View, StyleSheet} from 'react-native';
 import {DatabaseMigration} from './DatabaseMigration';
