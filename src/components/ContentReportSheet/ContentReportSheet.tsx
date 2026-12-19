@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ContentReportSheet.tsx in components/ContentReportSheet.
+ */
 import {View, Alert} from 'react-native';
 import React, {useContext, useState} from 'react';
 
