@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for styles.ts in components/ChatInput.
+ */
 import {StyleSheet} from 'react-native';
 
 import {Theme} from '../../utils/types';
