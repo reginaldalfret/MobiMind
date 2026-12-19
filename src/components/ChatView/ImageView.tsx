@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ImageView.tsx in components/ChatView.
+ */
 import * as React from 'react';
 import {ImageRequireSource, ImageURISource, View} from 'react-native';
 
